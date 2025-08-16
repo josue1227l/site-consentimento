@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consentimento de Dados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="consentPopup" class="popup">
+        <div class="popup-content">
+            <h2>Consentimento de Dados</h2>
+            <p>Este site coleta dados básicos para fins educativos. Você concorda com o uso de seus dados conforme a LGPD?</p>
+            <button id="aceitar">Aceitar</button>
+            <button id="recusar">Recusar</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>Consentimento de Dados e Transparência</h1>
+        <p>Educação digital e proteção de dados pessoais (LGPD)</p>
+    </header>
+
+    <main>
+        <section id="formulario">
+            <h2>Formulário de Cadastro</h2>
+            <form id="dataForm">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label>
+                    <input type="checkbox" id="consentimento" required>
+                    Concordo com a coleta e uso dos meus dados de acordo com a LGPD.
+                </label>
+
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="mensagem"></p>
+        </section>
+
+        <section id="educativo">
+            <h2>Área Educativa</h2>
+            <p>A Lei Geral de Proteção de Dados (LGPD) protege a privacidade dos usuários. É fundamental obter consentimento explícito antes de coletar dados pessoais.</p>
+            <ul>
+                <li>Use senhas seguras e únicas</li>
+                <li>Não compartilhe dados sensíveis sem autorização</li>
+                <li>Verifique a política de privacidade dos sites que utiliza</li>
+            </ul>
+        </section>
+
+        <section id="politica">
+            <h2>Política de Privacidade</h2>
+            <p>Este site coleta apenas informações básicas para fins educativos. Nenhum dado é compartilhado externamente.</p>
+            <button id="baixarDados">Baixar meus dados</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Projeto Educando para a Cidadania</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
